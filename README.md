@@ -29,4 +29,5 @@
 - [Tanıtım Sayfası](index.html)
 - [Gizlilik Politikası](privacy-policy.html)
 - [Kullanım Koşulları](terms-and-conditions.html)
+- [Destek](support.html)
 - **İletişim**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)
