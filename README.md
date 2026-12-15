@@ -5,6 +5,7 @@
 > **Türkiye'nin 81 ilindeki güncel nöbetçi eczaneleri haritada görün, mesafeye göre sıralayın; tek dokunuşla arayın veya yol tarifi alın.**
 
 [![App Store'dan İndirin](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6755129639)
+[![Google Play'den edinin](https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.sevincaeren.nobetcieczane)
 
 ## Özellikler
 
