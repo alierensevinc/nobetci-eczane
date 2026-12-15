@@ -1,41 +1,32 @@
-![Nöbetçi Eczane Plus](./assets/header.png)
-
 # Nöbetçi Eczane Plus
 
-**Acil durumlarda ve gece saatlerinde size en yakın nöbetçi eczaneyi saniyeler içinde bulun.**
+![Nöbetçi Eczane Plus](assets/icon.png)
 
-Nöbetçi Eczane Plus, Türkiye'nin 81 il ve tüm ilçelerindeki güncel nöbetçi eczanelere harita ve liste üzerinden anında ulaşmanızı sağlayan iOS mobil uygulamasıdır.
+> **Türkiye'nin 81 ilindeki güncel nöbetçi eczaneleri haritada görün, mesafeye göre sıralayın; tek dokunuşla arayın veya yol tarifi alın.**
 
-- **App Store:** [Nöbetçi Eczane Plus — iOS](https://apps.apple.com/tr/app/n%C3%B6bet%C3%A7i-eczane-plus/id6755129639)
+[![App Store'dan İndirin](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/id6755129639)
 
----
+## Özellikler
 
-## Uygulama Özellikleri
-
-- **Konum Tabanlı Sıralama:** Mevcut konumunuzu algılar ve çevrenizdeki nöbetçi eczaneleri mesafeye göre en yakından uzağa sıralar.
-- **Canlı Harita Görünümü:** Harita açıldığında konumunuza otomatik ortalanır; pinler üzerinden adres, telefon ve mesafe bilgilerini anında gösterir.
-- **81 İl ve Tüm İlçelerde Hızlı Arama:** Türkçe karakter uyumlu akıllı arama ile il ve ilçeler arasında tek dokunuşla geçiş yapın.
-- **Çoklu Navigasyon Desteği:** Apple Haritalar, Google Haritalar, Yandex Navigasyon, Yandex Haritalar veya Waze üzerinden tek dokunuşla yol tarifi başlatın.
-- **Doğrudan Arama ve Paylaşım:** Eczaneyi doğrudan arayın veya nöbet bilgisi ve konum bağlantısını tek tıkla paylaşın.
-- **Güncel ve Doğrulanmış Veri:** Nöbet listeleri ve nöbet saatleri düzenli olarak güncellenir.
-
----
+- **Konum tabanlı sıralama**: Mevcut konumunuzu otomatik algılar, ilçenizdeki nöbetçi eczaneleri kilometre mesafesiyle birlikte en yakından uzağa sıralar.
+- **Haritada anlık görünüm**: Harita açıldığında konumunuza otomatik ortalanır; çevrenizdeki tüm nöbetçi eczaneleri pinler ve özet bilgi kartlarıyla gösterir.
+- **Tek dokunuşla yol tarifi**: Apple Haritalar, Google Haritalar, Yandex Navigasyon, Yandex Haritalar veya Waze ile hemen rota oluşturun.
+- **81 il ve tüm ilçelerde arama**: Türkçe karakter duyarlı akıllı arama ile dilediğiniz il veya ilçeyi seçin ve o bölgedeki nöbet listesini görüntüleyin.
+- **Doğrudan arama ve paylaşım**: Tek dokunuşla eczaneyi arayın; adres, nöbet saatleri ve konum bağlantısını sevdiklerinizle paylaşın.
+- **Güncel nöbet listeleri**: Nöbet listeleri ve çalışma saatleri düzenli olarak güncellenir; önbellekleme sayesinde sekmeler arası geçişler anlıktır.
 
 ## Ekran Görüntüleri
 
-| Harita Görünümü | Yol Tarifi & Detay | En Yakından Sıralı Liste | 81 İl & İlçe Seçimi |
-| :---: | :---: | :---: | :---: |
-| ![En Yakın Eczaneler](./assets/store1.jpeg) | ![Tek Dokunuşla Yol Tarifi](./assets/store2.jpeg) | ![En Yakından Sıralı Liste](./assets/store3.jpeg) | ![81 İl Güncel Nöbet Listesi](./assets/store4.jpeg) |
+<p align="center">
+  <img src="assets/screen-1.png" alt="Mesafeye göre sıralanmış nöbetçi eczane listesi" width="23%">
+  <img src="assets/screen-2.png" alt="Haritada çevredeki nöbetçi eczane işaretleri" width="23%">
+  <img src="assets/screen-3.png" alt="Harita üzerinde seçili eczanenin bilgi kartı" width="23%">
+  <img src="assets/screen-4.png" alt="İl ve ilçe seçme ekranı" width="23%">
+</p>
 
----
+## Yasal ve Destek
 
-## Yasal Bilgilendirme
-
-Uygulamamızı kullanarak aşağıdaki politikaları kabul etmiş sayılırsınız:
-
-- [Gizlilik Politikası](./privacy-policy.html)
-- [Kullanım Koşulları ve Şartları](./terms-and-conditions.html)
-
-## Destek / Support
-
-Uygulama ile ilgili herhangi bir sorun yaşarsanız veya geri bildirimde bulunmak isterseniz [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com) adresinden bizimle iletişime geçebilirsiniz.
+- [Tanıtım Sayfası](index.html)
+- [Gizlilik Politikası](privacy-policy.html)
+- [Kullanım Koşulları](terms-and-conditions.html)
+- **İletişim**: [sevinc.aeren@gmail.com](mailto:sevinc.aeren@gmail.com)

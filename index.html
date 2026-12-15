@@ -1,690 +1,163 @@
 <!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nöbetçi Eczane Plus — Türkiye Geneli En Yakın Nöbetçi Eczaneler</title>
-    <meta
-      name="description"
-      content="Türkiye'nin 81 il ve tüm ilçelerindeki güncel nöbetçi eczaneleri haritada ve listede anında bulun. Konumunuza en yakın nöbetçi eczaneye tek dokunuşla yol tarifi alın veya arayın."
-    />
-    <meta name="theme-color" content="#cd2426" />
 
-    <!-- Favicon & App Icons -->
-    <link rel="icon" href="./favicon.ico" sizes="32x32" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
-
-    <!-- Open Graph / Social -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Nöbetçi Eczane Plus" />
-    <meta
-      property="og:description"
-      content="Türkiye'nin 81 ilindeki güncel nöbetçi eczaneleri konumunuza göre en yakından uzağa listeleyin ve haritada anında görün."
-    />
-    <meta property="og:image" content="https://alierensevinc.github.io/NobetciEczanePlus/assets/header.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-
-    <!-- Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nöbetçi Eczane Plus - En Yakın Nöbetçi Eczane</title>
+    <meta name="description" content="Türkiye'nin 81 ilindeki güncel nöbetçi eczaneleri haritada görün, mesafeye göre sıralayın; tek dokunuşla arayın veya yol tarifi başlatın.">
+    <meta name="theme-color" content="#F5F5F5">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
     <link rel="canonical" href="https://alierensevinc.github.io/NobetciEczanePlus/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nöbetçi Eczane Plus - En Yakın Nöbetçi Eczane">
+    <meta property="og:description" content="Türkiye'nin 81 ilindeki güncel nöbetçi eczaneleri haritada görün, mesafeye göre sıralayın; tek dokunuşla arayın veya yol tarifi başlatın.">
+    <meta property="og:image" content="https://alierensevinc.github.io/NobetciEczanePlus/assets/icon.png">
     <meta property="og:url" content="https://alierensevinc.github.io/NobetciEczanePlus/">
+    <meta name="twitter:card" content="summary">
     <meta name="apple-itunes-app" content="app-id=6755129639">
-  </head>
-  <body>
-    <!-- Sticky Header -->
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="./index.html" class="brand" aria-label="Nöbetçi Eczane Plus Ana Sayfa">
-          <img
-            src="./assets/favicon-192.png"
-            alt="Nöbetçi Eczane Plus ikonu"
-            class="brand-icon"
-            width="38"
-            height="38"
-          />
-          <span>Nöbetçi Eczane Plus</span>
-        </a>
+    <link rel="preload" href="assets/fonts/Montserrat-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+</head>
 
-        <nav class="nav-links" aria-label="Ana menü">
-          <a href="#ozellikler">Özellikler</a>
-          <a href="#incele">Uygulama</a>
-          <a href="#ekranlar">Ekran Görüntüleri</a>
-          <a href="#destek">Destek</a>
-          <a href="./privacy-policy.html">Gizlilik</a>
-        </nav>
+<body>
 
-        <div class="header-actions">
-          <a
-            href="https://apps.apple.com/tr/app/n%C3%B6bet%C3%A7i-eczane-plus/id6755129639"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-dark btn-sm"
-          >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.83 1.14-1.99 1.01-3.15-.98.04-2.17.65-2.87 1.48-.62.72-1.17 1.9-1.02 3.03 1.1.08 2.2-.54 2.88-1.36"
-              />
-            </svg>
-            <span>App Store</span>
-          </a>
-
-          <button
-            type="button"
-            class="menu-toggle"
-            id="menuToggle"
-            aria-label="Menüyü aç veya kapat"
-            aria-expanded="false"
-          >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <line x1="4" y1="7" x2="20" y2="7" />
-              <line x1="4" y1="12" x2="20" y2="12" />
-              <line x1="4" y1="17" x2="20" y2="17" />
-            </svg>
-          </button>
+    <header class="nav">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Nöbetçi Eczane Plus</a>
+            <nav class="nav-links" aria-label="Ana menü">
+                <a href="#features">Özellikler</a>
+                <a href="#screenshots">Ekran Görüntüleri</a>
+                <a class="btn" href="https://apps.apple.com/app/id6755129639">İndir</a>
+            </nav>
         </div>
-      </div>
-
-      <div class="mobile-menu" id="mobileMenu">
-        <a href="#ozellikler">Özellikler</a>
-        <a href="#incele">Uygulama</a>
-        <a href="#ekranlar">Ekran Görüntüleri</a>
-        <a href="#destek">Destek</a>
-        <a href="./privacy-policy.html">Gizlilik Politikası</a>
-        <a href="./terms-and-conditions.html">Kullanım Koşulları</a>
-      </div>
     </header>
 
     <main>
-      <!-- Brand Header Banner -->
-      <div class="brand-banner-wrap">
-        <div class="container">
-          <div class="brand-banner">
-            <img
-              src="./assets/header.png"
-              alt="Nöbetçi Eczane Plus marka başlığı"
-              width="3840"
-              height="1646"
-            />
-          </div>
-        </div>
-      </div>
-
-      <!-- Hero Section -->
-      <section class="hero">
-        <div class="container hero-grid">
-          <div>
-            <div class="eyebrow">
-              <span class="eyebrow-dot" aria-hidden="true"></span>
-              <span>iOS için Ücretsiz &middot; Sürüm 2.1</span>
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <span class="eyebrow">iOS için ücretsiz · 81 il</span>
+                    <h1>En yakın nöbetçi eczane, <span>saniyeler içinde.</span></h1>
+                    <p class="lead">Acil durumlarda ve gece saatlerinde Türkiye'nin 81 ilindeki güncel nöbetçi eczaneleri haritada görün, mesafeye göre sıralayın; tek dokunuşla arayın veya yol tarifi başlatın.</p>
+                    <div class="store-row">
+                        <a class="store-badge" href="https://apps.apple.com/app/id6755129639">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="App Store'dan İndirin" width="162" height="54">
+                        </a>
+                        <div class="store-meta">
+                            <span>81 il</span>
+                            <span>Konuma göre sıralı</span>
+                            <span>Ücretsiz</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-phones" aria-hidden="true">
+                    <div class="phone back"><img src="assets/screen-2.png" alt=""></div>
+                    <div class="phone front"><img src="assets/screen-1.png" alt=""></div>
+                </div>
             </div>
+        </section>
 
-            <h1>
-              En yakın nöbetçi eczane,
-              <span class="accent">saniyeler içinde.</span>
-            </h1>
+        <section id="features" class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>İhtiyacınız olan bilgiye karmaşa olmadan ulaşın</h2>
+                    <p>Acil bir anda zaman kaybetmemeniz için sade ve hızlı bir deneyim.</p>
+                </div>
 
-            <p class="hero-lead">
-              Acil durumlarda ve gece saatlerinde Türkiye'nin 81 ilindeki güncel
-              nöbetçi eczaneleri haritada görün, mesafeye göre sıralayın; tek
-              dokunuşla arayın veya yol tarifi başlatın.
-            </p>
+                <div class="features">
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                        <h3>Konum tabanlı sıralama</h3>
+                        <p>Mevcut konumunuzu otomatik algılar, ilçenizdeki nöbetçi eczaneleri kilometre mesafesiyle birlikte en yakından uzağa sıralar.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+                        <h3>Haritada anlık görünüm</h3>
+                        <p>Harita açıldığında konumunuza otomatik ortalanır; çevrenizdeki tüm nöbetçi eczaneleri pinler ve özet bilgi kartlarıyla gösterir.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+                        <h3>Tek dokunuşla yol tarifi</h3>
+                        <p>Apple Haritalar, Google Haritalar, Yandex Navigasyon, Yandex Haritalar veya Waze ile hemen rota oluşturun.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div>
+                        <h3>81 il ve tüm ilçelerde arama</h3>
+                        <p>Türkçe karakter duyarlı akıllı arama ile dilediğiniz il veya ilçeyi seçin ve o bölgedeki nöbet listesini görüntüleyin.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+                        <h3>Doğrudan arama ve paylaşım</h3>
+                        <p>Tek dokunuşla eczaneyi arayın; adres, nöbet saatleri ve konum bağlantısını sevdiklerinizle paylaşın.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                        <h3>Güncel nöbet listeleri</h3>
+                        <p>Nöbet listeleri ve çalışma saatleri düzenli olarak güncellenir; önbellekleme sayesinde sekmeler arası geçişler anlıktır.</p>
+                    </article>
+                </div>
 
-            <div class="hero-cta">
-              <a
-                href="https://apps.apple.com/tr/app/n%C3%B6bet%C3%A7i-eczane-plus/id6755129639"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary btn-lg"
-              >
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path
-                    d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.83 1.14-1.99 1.01-3.15-.98.04-2.17.65-2.87 1.48-.62.72-1.17 1.9-1.02 3.03 1.1.08 2.2-.54 2.88-1.36"
-                  />
-                </svg>
-                <span>App Store'dan İndir</span>
-              </a>
-              <a href="#ekranlar" class="btn btn-outline btn-lg">
-                <span>Ekran Görüntüleri</span>
-              </a>
             </div>
+        </section>
 
-            <div class="hero-stats">
-              <div>
-                <div class="stat-value">81 İl</div>
-                <div class="stat-label">970+ ilçe kapsamı</div>
-              </div>
-              <div>
-                <div class="stat-value">Anlık GPS</div>
-                <div class="stat-label">En yakından sıralı</div>
-              </div>
-              <div>
-                <div class="stat-value">Çoklu Harita</div>
-                <div class="stat-label">Apple, Google, Yandex</div>
-              </div>
+        <section id="screenshots" class="section gallery-section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Uygulamayı yakından inceleyin</h2>
+                    <p>Liste, harita ve konum seçimi arasında saniyeler içinde geçiş yapın.</p>
+                </div>
             </div>
-          </div>
-
-          <div class="hero-visual">
-            <div class="hero-glow" aria-hidden="true"></div>
-            <div class="phone-stage">
-              <div class="phone-frame phone-front">
-                <img
-                  src="./assets/3.PNG"
-                  alt="Nöbetçi Eczane Plus en yakından sıralı eczane listesi"
-                />
-              </div>
-              <div class="phone-frame phone-back">
-                <img
-                  src="./assets/2.PNG"
-                  alt="Nöbetçi Eczane Plus harita üzerinde eczane kartı ve yol tarifi"
-                />
-              </div>
+            <div class="gallery">
+                <figure>
+                    <div class="phone"><img src="assets/screen-1.png" alt="Mesafeye göre sıralanmış nöbetçi eczane listesi" loading="lazy"></div>
+                    <figcaption>En yakından sıralı liste<small>Ara, yol tarifi al, paylaş</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-2.png" alt="Haritada çevredeki nöbetçi eczane işaretleri" loading="lazy"></div>
+                    <figcaption>Canlı harita<small>Bölgenizdeki tüm eczaneler</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-3.png" alt="Harita üzerinde seçili eczanenin bilgi kartı" loading="lazy"></div>
+                    <figcaption>Haritada hızlı aksiyonlar<small>Haritadan çıkmadan arayın</small></figcaption>
+                </figure>
+                <figure>
+                    <div class="phone"><img src="assets/screen-4.png" alt="İl ve ilçe seçme ekranı" loading="lazy"></div>
+                    <figcaption>İl ve ilçe seçici<small>81 il, tüm ilçeler</small></figcaption>
+                </figure>
             </div>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- Features Section -->
-      <section class="section section-surface" id="ozellikler">
-        <div class="container">
-          <div class="section-header">
-            <div class="section-kicker">Özellikler</div>
-            <h2>İhtiyacınız olan bilgiye, karmaşa olmadan ulaşın.</h2>
-            <p>
-              Nöbetçi Eczane Plus, acil bir anda zaman kaybetmemeniz için sade
-              ve yüksek hızlı bir deneyim sunar.
-            </p>
-          </div>
-
-          <div class="features-grid">
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-              </div>
-              <h3>Konum Tabanlı Sıralama</h3>
-              <p>
-                Mevcut konumunuzu otomatik algılar, ilçenizdeki nöbetçi
-                eczaneleri kilometre mesafesiyle birlikte en yakından uzağa
-                sıralar.
-              </p>
-            </article>
-
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
-                  <line x1="9" y1="3" x2="9" y2="18" />
-                  <line x1="15" y1="6" x2="15" y2="21" />
-                </svg>
-              </div>
-              <h3>Haritada Anlık Görünüm</h3>
-              <p>
-                Harita açıldığında konumunuza otomatik ortalanır; çevrenizdeki
-                tüm nöbetçi eczaneleri pinler ve özet bilgi kartlarıyla
-                gösterir.
-              </p>
-            </article>
-
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="3 11 22 2 13 21 11 13 3 11" />
-                </svg>
-              </div>
-              <h3>Tek Dokunuşla Yol Tarifi</h3>
-              <p>
-                Apple Haritalar, Google Haritalar, Yandex Navigasyon, Yandex
-                Haritalar veya Waze arasından tercih ettiğiniz uygulamayla
-                hemen rota oluşturun.
-              </p>
-            </article>
-
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="11" cy="11" r="8" />
-                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
-                </svg>
-              </div>
-              <h3>81 İl ve Tüm İlçelerde Hızlı Arama</h3>
-              <p>
-                Türkçe karakter duyarlı akıllı arama ile dilediğiniz il veya
-                ilçeyi tek dokunuşla seçin ve o bölgedeki nöbet listesini
-                görüntüleyin.
-              </p>
-            </article>
-
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-              </div>
-              <h3>Doğrudan Arama ve Paylaşım</h3>
-              <p>
-                Numarayı kopyalamadan tek dokunuşla eczaneyi arayın; adres,
-                nöbet saatleri ve konum bağlantısını sevdiklerinizle anında
-                paylaşın.
-              </p>
-            </article>
-
-            <article class="feature-card">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  <path d="m9 12 2 2 4-4" />
-                </svg>
-              </div>
-              <h3>Güncel ve Doğrulanmış Veri</h3>
-              <p>
-                Nöbet listeleri ve çalışma saatleri düzenli olarak güncellenir;
-                hızlı önbellekleme sayesinde sekmeler arası geçişler anlıktır.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Interactive App Explorer -->
-      <section class="section" id="incele">
-        <div class="container">
-          <div class="section-header">
-            <div class="section-kicker">Arayüz Deneyimi</div>
-            <h2>Uygulamayı yakından inceleyin.</h2>
-            <p>
-              Liste, harita ve konum seçimi arasında saniyeler içinde geçiş
-              yapın.
-            </p>
-          </div>
-
-          <div class="explorer-grid">
-            <div class="explorer-tabs" role="tablist" aria-label="Uygulama ekranları">
-              <button
-                type="button"
-                class="explorer-tab active"
-                role="tab"
-                aria-selected="true"
-                data-img="./assets/3.PNG"
-                data-alt="En yakından sıralı nöbetçi eczane listesi"
-              >
-                <span class="explorer-tab-icon" aria-hidden="true">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="8" y1="6" x2="21" y2="6" />
-                    <line x1="8" y1="12" x2="21" y2="12" />
-                    <line x1="8" y1="18" x2="21" y2="18" />
-                    <line x1="3" y1="6" x2="3.01" y2="6" />
-                    <line x1="3" y1="12" x2="3.01" y2="12" />
-                    <line x1="3" y1="18" x2="3.01" y2="18" />
-                  </svg>
-                </span>
-                <span>
-                  <h3>En Yakından Sıralı Liste</h3>
-                  <p>
-                    Mesafe rozeti, telefon, adres, ara, yol tarifi ve paylaşım
-                    butonlarıyla temiz kart tasarımı.
-                  </p>
-                </span>
-              </button>
-
-              <button
-                type="button"
-                class="explorer-tab"
-                role="tab"
-                aria-selected="false"
-                data-img="./assets/1.PNG"
-                data-alt="Haritada çevrenizdeki nöbetçi eczaneler"
-              >
-                <span class="explorer-tab-icon" aria-hidden="true">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
-                    <line x1="9" y1="3" x2="9" y2="18" />
-                    <line x1="15" y1="6" x2="15" y2="21" />
-                  </svg>
-                </span>
-                <span>
-                  <h3>Canlı Harita Görünümü</h3>
-                  <p>
-                    Konumunuza otomatik odaklanan haritada bölgenizdeki tüm
-                    nöbetçi eczaneleri bir bakışta görün.
-                  </p>
-                </span>
-              </button>
-
-              <button
-                type="button"
-                class="explorer-tab"
-                role="tab"
-                aria-selected="false"
-                data-img="./assets/2.PNG"
-                data-alt="Harita eczane detay penceresi ve hızlı aksiyonlar"
-              >
-                <span class="explorer-tab-icon" aria-hidden="true">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="3 11 22 2 13 21 11 13 3 11" />
-                  </svg>
-                </span>
-                <span>
-                  <h3>Harita Üzerinde Hızlı Aksiyonlar</h3>
-                  <p>
-                    Pin'e dokunarak mesafeyi ve adresi inceleyin; haritadan
-                    çıkmadan arayın, yol tarifi alın veya paylaşın.
-                  </p>
-                </span>
-              </button>
-
-              <button
-                type="button"
-                class="explorer-tab"
-                role="tab"
-                aria-selected="false"
-                data-img="./assets/4.PNG"
-                data-alt="Aranabilir il ve ilçe konum seçici"
-              >
-                <span class="explorer-tab-icon" aria-hidden="true">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8" />
-                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
-                  </svg>
-                </span>
-                <span>
-                  <h3>Akıllı İl ve İlçe Seçici</h3>
-                  <p>
-                    81 il ve tüm ilçeler içinde anlık filtreleme ile aradığınız
-                    bölgeye tek dokunuşta ulaşın.
-                  </p>
-                </span>
-              </button>
+        <section class="section">
+            <div class="wrap">
+                <div class="cta">
+                    <img class="app-icon" src="assets/icon.png" alt="Nöbetçi Eczane Plus uygulama ikonu">
+                    <h2>Nöbetçi eczane her an cebinizde</h2>
+                    <p>Nöbetçi Eczane Plus'ı App Store'dan ücretsiz indirin.</p>
+                    <a class="store-badge" href="https://apps.apple.com/app/id6755129639">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="App Store'dan İndirin" width="162" height="54">
+                    </a>
+                </div>
             </div>
-
-            <div class="explorer-preview">
-              <div class="explorer-phone">
-                <img
-                  id="explorerImage"
-                  src="./assets/3.PNG"
-                  alt="En yakından sıralı nöbetçi eczane listesi"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- App Store Visual Gallery -->
-      <section class="section section-surface" id="ekranlar">
-        <div class="container">
-          <div class="section-header centered">
-            <div class="section-kicker">Ekran Görüntüleri</div>
-            <h2>Her detayda netlik ve hız.</h2>
-            <p>
-              Tam ekran incelemek için herhangi bir görsele tıklayabilirsiniz.
-            </p>
-          </div>
-
-          <div class="gallery-grid">
-            <button
-              type="button"
-              class="gallery-card"
-              data-lightbox-index="0"
-              aria-label="En Yakın Eczaneler ekran görüntüsünü büyüt"
-            >
-              <img
-                src="./assets/store1.jpeg"
-                alt="En Yakın Eczaneler — Çevrendeki nöbetçileri haritada anında gör"
-                loading="lazy"
-              />
-            </button>
-            <button
-              type="button"
-              class="gallery-card"
-              data-lightbox-index="1"
-              aria-label="Tek Dokunuşla Yol Tarifi ekran görüntüsünü büyüt"
-            >
-              <img
-                src="./assets/store2.jpeg"
-                alt="Tek Dokunuşla Yol Tarifi — Navigasyonu başlat, hemen ara veya paylaş"
-                loading="lazy"
-              />
-            </button>
-            <button
-              type="button"
-              class="gallery-card"
-              data-lightbox-index="2"
-              aria-label="En Yakından Sıralı Liste ekran görüntüsünü büyüt"
-            >
-              <img
-                src="./assets/store3.jpeg"
-                alt="En Yakından Sıralı Liste — Mesafe, adres ve telefon bilgisi tek bakışta"
-                loading="lazy"
-              />
-            </button>
-            <button
-              type="button"
-              class="gallery-card"
-              data-lightbox-index="3"
-              aria-label="81 İl Güncel Nöbet Listesi ekran görüntüsünü büyüt"
-            >
-              <img
-                src="./assets/store4.jpeg"
-                alt="81 İl, Güncel Nöbet Listesi — İl ve ilçeye göre hızla filtrele"
-                loading="lazy"
-              />
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <!-- Download & Support CTA -->
-      <section class="section" id="destek">
-        <div class="container">
-          <div class="cta-card">
-            <div class="cta-left">
-              <img
-                src="./assets/icon.png"
-                alt="Nöbetçi Eczane Plus uygulama ikonu"
-                class="cta-app-icon"
-                width="76"
-                height="76"
-              />
-              <div>
-                <h2>Hemen indirin veya destek alın.</h2>
-                <p>
-                  Uygulama ile ilgili soru, öneri ya da geri bildirimleriniz
-                  için bize e-posta ile doğrudan ulaşabilirsiniz.
-                </p>
-              </div>
-            </div>
-
-            <div class="cta-actions">
-              <a
-                href="https://apps.apple.com/tr/app/n%C3%B6bet%C3%A7i-eczane-plus/id6755129639"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-white btn-lg"
-              >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path
-                    d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.68-.83 1.14-1.99 1.01-3.15-.98.04-2.17.65-2.87 1.48-.62.72-1.17 1.9-1.02 3.03 1.1.08 2.2-.54 2.88-1.36"
-                  />
-                </svg>
-                <span>App Store'dan İndir</span>
-              </a>
-
-              <a
-                href="mailto:sevinc.aeren@gmail.com?subject=N%C3%B6bet%C3%A7i%20Eczane%20Plus%20Destek"
-                class="btn btn-outline-light btn-lg"
-              >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect width="20" height="16" x="2" y="4" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                </svg>
-                <span>sevinc.aeren@gmail.com</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+        </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">
-          <img src="./assets/favicon-192.png" alt="Nöbetçi Eczane Plus" width="32" height="32" />
-          <div>
-            <strong>Nöbetçi Eczane Plus</strong>
-            <div class="footer-copy">&copy; 2026 Ali Eren Sevinç. Tüm hakları saklıdır.</div>
-          </div>
+    <footer class="footer">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">Nöbetçi Eczane Plus</a>
+            <nav aria-label="Alt menü">
+                <a href="https://apps.apple.com/app/id6755129639">App Store</a>
+                <a href="privacy-policy.html">Gizlilik Politikası</a>
+                <a href="terms-and-conditions.html">Kullanım Koşulları</a>
+                <a href="mailto:sevinc.aeren@gmail.com">İletişim</a>
+            </nav>
+            <span>&copy; 2026 Ali Eren Sevinç</span>
         </div>
-
-        <div class="footer-links">
-          <a href="./privacy-policy.html">Gizlilik Politikası</a>
-          <a href="./terms-and-conditions.html">Kullanım Koşulları</a>
-          <a href="mailto:sevinc.aeren@gmail.com">Destek</a>
-          <a
-            href="https://apps.apple.com/tr/app/n%C3%B6bet%C3%A7i-eczane-plus/id6755129639"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            App Store
-          </a>
-        </div>
-      </div>
     </footer>
 
-    <!-- Lightbox Modal -->
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Ekran görüntüsü önizleme">
-      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Kapat">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="18" y1="6" x2="6" y2="18" />
-          <line x1="6" y1="6" x2="18" y2="18" />
-        </svg>
-      </button>
-      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Önceki görsel">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="15 18 9 12 15 6" />
-        </svg>
-      </button>
-      <div class="lightbox-content">
-        <img id="lightboxImage" src="" alt="" />
-      </div>
-      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sonraki görsel">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="9 18 15 12 9 6" />
-        </svg>
-      </button>
-    </div>
+</body>
 
-    <script>
-      (function () {
-        // Mobile menu toggle
-        var menuToggle = document.getElementById("menuToggle");
-        var mobileMenu = document.getElementById("mobileMenu");
-        if (menuToggle && mobileMenu) {
-          menuToggle.addEventListener("click", function () {
-            var isOpen = mobileMenu.classList.toggle("open");
-            menuToggle.setAttribute("aria-expanded", String(isOpen));
-          });
-          mobileMenu.querySelectorAll("a").forEach(function (link) {
-            link.addEventListener("click", function () {
-              mobileMenu.classList.remove("open");
-              menuToggle.setAttribute("aria-expanded", "false");
-            });
-          });
-        }
-
-        // Interactive screen switcher
-        var explorerTabs = document.querySelectorAll(".explorer-tab");
-        var explorerImage = document.getElementById("explorerImage");
-        explorerTabs.forEach(function (tab) {
-          tab.addEventListener("click", function () {
-            explorerTabs.forEach(function (t) {
-              t.classList.remove("active");
-              t.setAttribute("aria-selected", "false");
-            });
-            tab.classList.add("active");
-            tab.setAttribute("aria-selected", "true");
-            if (explorerImage) {
-              explorerImage.src = tab.getAttribute("data-img");
-              explorerImage.alt = tab.getAttribute("data-alt");
-            }
-          });
-        });
-
-        // Gallery lightbox
-        var galleryItems = [
-          {
-            src: "./assets/store1.jpeg",
-            alt: "En Yakın Eczaneler — Çevrendeki nöbetçileri haritada anında gör",
-          },
-          {
-            src: "./assets/store2.jpeg",
-            alt: "Tek Dokunuşla Yol Tarifi — Navigasyonu başlat, hemen ara veya paylaş",
-          },
-          {
-            src: "./assets/store3.jpeg",
-            alt: "En Yakından Sıralı Liste — Mesafe, adres ve telefon bilgisi tek bakışta",
-          },
-          {
-            src: "./assets/store4.jpeg",
-            alt: "81 İl, Güncel Nöbet Listesi — İl ve ilçeye göre hızla filtrele",
-          },
-        ];
-
-        var lightbox = document.getElementById("lightbox");
-        var lightboxImg = document.getElementById("lightboxImage");
-        var currentIndex = 0;
-
-        function showSlide(index) {
-          currentIndex = (index + galleryItems.length) % galleryItems.length;
-          lightboxImg.src = galleryItems[currentIndex].src;
-          lightboxImg.alt = galleryItems[currentIndex].alt;
-        }
-
-        function openLightbox(index) {
-          showSlide(index);
-          lightbox.classList.add("open");
-          document.body.style.overflow = "hidden";
-        }
-
-        function closeLightbox() {
-          lightbox.classList.remove("open");
-          document.body.style.overflow = "";
-        }
-
-        document.querySelectorAll("[data-lightbox-index]").forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            openLightbox(Number(btn.getAttribute("data-lightbox-index")));
-          });
-        });
-
-        document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
-        document.getElementById("lightboxPrev").addEventListener("click", function () {
-          showSlide(currentIndex - 1);
-        });
-        document.getElementById("lightboxNext").addEventListener("click", function () {
-          showSlide(currentIndex + 1);
-        });
-        lightbox.addEventListener("click", function (e) {
-          if (e.target === lightbox) closeLightbox();
-        });
-        document.addEventListener("keydown", function (e) {
-          if (!lightbox.classList.contains("open")) return;
-          if (e.key === "Escape") closeLightbox();
-          if (e.key === "ArrowLeft") showSlide(currentIndex - 1);
-          if (e.key === "ArrowRight") showSlide(currentIndex + 1);
-        });
-      })();
-    </script>
-  </body>
 </html>
